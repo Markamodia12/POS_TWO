@@ -1,0 +1,27 @@
+/* ETIVAC ROADHOUSE Theme - Shared Styles */
+
+:root {
+    --roadhouse-brown-dark: #1a0f0a;
+    --roadhouse-brown: #2b1a12;
+    --roadhouse-brown-medium: #3e2416;
+    --roadhouse-brown-light: #4a2c1f;
+    --roadhouse-yellow: #ffcc00;
+    --roadhouse-yellow-dark: #ffaa00;
+    --roadhouse-gold: #d4a574;
+    --roadhouse-success: #00cc44;
+    --roadhouse-danger: #ff4444;
+}
+
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #2b1a12 0%, #1a0f0a 100%);
+    background-image: 
+        url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?fit=crop&w=1600&q=80'),
+        linear-gradient(135deg, rgba(43, 26, 18, 0.95) 0%, rgba(26, 15, 10, 0.95) 100%);
+    background-blend-mode: overlay;
+    background-size: cover;
+    background-attachment: fixed;
+    color: #fff;
+}
+
